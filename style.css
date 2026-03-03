@@ -1,0 +1,90 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe6f0, #ffd6eb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    padding: 35px;
+    width: 380px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 105, 180, 0.2);
+    text-align: center;
+}
+
+h2 {
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    position: relative;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ffc2dd;
+    border-radius: 12px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #ff66b2;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.3);
+}
+
+#toggle {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #d63384;
+    font-weight: bold;
+}
+
+.strength-bar {
+    width: 100%;
+    height: 10px;
+    background: #ffe6f2;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+#strength-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: 0.4s ease;
+}
+
+#strength-text {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.requirements {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+    text-align: left;
+}
+
+.requirements li {
+    margin: 6px 0;
+    color: #ff4d88;
+    transition: 0.3s;
+}
+
+.valid {
+    color: #28a745 !important;
+    font-weight: bold;
+}
